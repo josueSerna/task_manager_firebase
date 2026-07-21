@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "600590878291",
+    "project_id": "taskwork-2bff6",
+    "storage_bucket": "taskwork-2bff6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:600590878291:android:2d5f83bc3d6fb8af40a8a6",
+        "android_client_info": {
+          "package_name": "com.example.aprobador_gestiones_trabajo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8dxUV3vMU3nSBrva7oV1qR_86lYkYF04"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
